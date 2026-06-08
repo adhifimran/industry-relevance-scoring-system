@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+.env.*
+
+# Cache
+.cache/
+.ipynb_checkpoints/
+
+# Large model files
+artifacts/indobert_industry_model/model.safetensors
+artifacts/indobert_industry_model/training_args.bin
+artifacts/training_runs/
+
+# Large datasets / generated files
+artifacts/modeling_dataset_sample.csv
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw large dataset
+final_merge_dataset.csv

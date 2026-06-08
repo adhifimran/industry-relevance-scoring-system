@@ -1,0 +1,21 @@
+{
+  "validation": {
+    "eval_loss": 0.17132996022701263,
+    "eval_accuracy": 0.9675,
+    "eval_f1_macro": 0.9674124509640831,
+    "eval_f1_weighted": 0.967412450964083,
+    "eval_precision_macro": 0.9676657190581948,
+    "eval_recall_macro": 0.9675,
+    "eval_runtime": 2.9766,
+    "eval_samples_per_second": 403.139,
+    "eval_steps_per_second": 25.196,
+    "epoch": 3.0
+  },
+  "test": {
+    "accuracy": 0.965,
+    "f1_macro": 0.9649828695333835,
+    "f1_weighted": 0.9649828695333834,
+    "precision_macro": 0.9652418790633464,
+    "recall_macro": 0.965
+  }
+}

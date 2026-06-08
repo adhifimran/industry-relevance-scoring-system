@@ -1,0 +1,38 @@
+{
+  "train_rows": 9600,
+  "validation_rows": 1200,
+  "test_rows": 1200,
+  "labels": [
+    "agriculture_fisheries",
+    "banking_finance",
+    "consumer_retail_fnb",
+    "energy_mining",
+    "healthcare_pharma",
+    "property_construction",
+    "technology_telecom",
+    "transport_automotive"
+  ],
+  "label2id": {
+    "agriculture_fisheries": 0,
+    "banking_finance": 1,
+    "consumer_retail_fnb": 2,
+    "energy_mining": 3,
+    "healthcare_pharma": 4,
+    "property_construction": 5,
+    "technology_telecom": 6,
+    "transport_automotive": 7
+  },
+  "id2label": {
+    "0": "agriculture_fisheries",
+    "1": "banking_finance",
+    "2": "consumer_retail_fnb",
+    "3": "energy_mining",
+    "4": "healthcare_pharma",
+    "5": "property_construction",
+    "6": "technology_telecom",
+    "7": "transport_automotive"
+  },
+  "max_samples_per_class": 1500,
+  "min_samples_per_class": 30,
+  "model_name": "indobenchmark/indobert-base-p1"
+}

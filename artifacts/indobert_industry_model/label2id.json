@@ -1,0 +1,10 @@
+{
+  "agriculture_fisheries": 0,
+  "banking_finance": 1,
+  "consumer_retail_fnb": 2,
+  "energy_mining": 3,
+  "healthcare_pharma": 4,
+  "property_construction": 5,
+  "technology_telecom": 6,
+  "transport_automotive": 7
+}
