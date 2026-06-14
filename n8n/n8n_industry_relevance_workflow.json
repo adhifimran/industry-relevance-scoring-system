@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Industry Relevance Scoring System",
+        "formDescription": "=<div>\n\n<p>\nThis form is used to classify the <strong>industry relevance</strong> of a news article using an NLP-based scoring system.\n</p>\n\n<p>\nPlease input the article <strong>title</strong> and <strong>content</strong> accurately. The system will analyze the text and return the most relevant industry label, confidence score, top-3 closest industries, and explanation with supporting evidence.\n</p>\n\n<p>\nFor the best result, use complete article content rather than only a short sentence.\n</p>\n\n</div>",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Title",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Content",
+              "fieldType": "textarea",
+              "requiredField": true
+            },
+            {
+              "fieldType": "html",
+              "html": "<div class=\"notice-enterprise\">\n\n  <h3 class=\"notice-title\">\n    ⚠️ Input Guideline\n  </h3>\n\n  <p>\n    Make sure the article title and content are clear before submitting. The system will classify the article based on industry relevance.\n  </p>\n\n  <ul>\n    <li>Use the original article title if available.</li>\n    <li>Paste the main article content, not only the headline.</li>\n    <li>Avoid unrelated text such as ads, navigation menu, or comments.</li>\n  </ul>\n\n  <p>\n    The result will include the predicted industry, confidence score, closest industries, explanation, evidence keywords, and supporting sentence.\n  </p>\n\n</div>"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Classify Article",
+          "customCss": "/* ===================================================== */\n/* GLOBAL */\n/* ===================================================== */\n\nbody {\n  margin: 0;\n  font-family: Inter, \"Segoe UI\", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;\n  background: #f4f7fb;\n  color: #0f172a !important;\n  font-size: 15px;\n}\n\n/* ===================================================== */\n/* CONTAINER & CARD */\n/* ===================================================== */\n\n.container {\n  display: flex;\n  justify-content: center;\n  padding: 40px 16px;\n  width: 100%;\n}\n\n.card {\n  width: 100%;\n  max-width: 1040px;\n  padding: 36px 32px;\n  background: #ffffff;\n  border: 1px solid #e2e8f0;\n  border-radius: 14px;\n  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);\n}\n\n/* ===================================================== */\n/* HEADER */\n/* ===================================================== */\n\n.form-header h1 {\n  font-size: 28px;\n  font-weight: 750;\n  text-align: center;\n  color: #0f172a !important;\n  margin-bottom: 18px;\n  letter-spacing: -0.02em;\n}\n\n.form-header::after {\n  content: \"\";\n  display: block;\n  width: 72px;\n  height: 3px;\n  background: #3da6cf;\n  margin: 14px auto 22px;\n  border-radius: 3px;\n}\n\n.form-header * {\n  color: #0f172a !important;\n}\n\n.form-description,\n.form-header p {\n  color: #475569 !important;\n  line-height: 1.7;\n  text-align: justify;\n}\n\n/* ===================================================== */\n/* INPUT */\n/* ===================================================== */\n\n.form-label {\n  font-size: 15px;\n  font-weight: 700;\n  margin-bottom: 10px;\n  color: #475569 !important;\n}\n\n.form-input,\ntextarea,\ninput {\n  width: 100%;\n  padding: 13px 16px;\n  font-size: 16px;\n  border: 1px solid #e2e8f0;\n  border-radius: 10px;\n  background: #f8fafc;\n  color: #0f172a !important;\n  transition: all 0.15s ease;\n}\n\n.form-input:focus,\ntextarea:focus,\ninput:focus {\n  outline: none;\n  border-color: #3da6cf;\n  background: #ffffff;\n  box-shadow: 0 0 0 3px rgba(61, 166, 207, 0.14);\n}\n\ntextarea {\n  min-height: 260px;\n  resize: vertical;\n  line-height: 1.6;\n}\n\n/* ===================================================== */\n/* ENTERPRISE NOTICE */\n/* ===================================================== */\n\n.form-group.html {\n  max-width: 900px;\n  margin: 32px auto;\n  padding: 28px 28px 24px;\n  border: 1px solid #e2e8f0;\n  border-radius: 14px;\n  background: #ffffff;\n  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);\n  line-height: 1.7;\n  font-size: 14px;\n}\n\n.form-group.html * {\n  color: #0f172a !important;\n  box-sizing: border-box;\n}\n\n.form-group.html > div > h3 {\n  display: inline-block;\n  background: #eef8fc;\n  color: #0f6f91 !important;\n  font-weight: 700;\n  font-size: 14px;\n  padding: 8px 14px;\n  border-radius: 999px;\n  margin-bottom: 14px;\n}\n\n.form-group.html > div > p {\n  text-align: justify;\n  margin-bottom: 14px;\n  color: #475569 !important;\n}\n\n.form-group.html > div > ul {\n  margin: 10px 0 18px 18px;\n  padding: 0;\n}\n\n.form-group.html > div > ul li {\n  margin-bottom: 8px;\n  color: #334155 !important;\n}\n\n.form-group.html strong {\n  color: #0f172a !important;\n}\n\n/* ===================================================== */\n/* SUBMIT BUTTON */\n/* ===================================================== */\n\n#submit-btn {\n  width: 100%;\n  max-width: 1040px;\n  height: 56px;\n  margin: 28px auto 0;\n  background: #3da6cf !important;\n  color: #ffffff !important;\n  border: none;\n  border-radius: 10px;\n  font-size: 16px;\n  font-weight: 700;\n  cursor: pointer;\n  transition: all 0.15s ease;\n}\n\n#submit-btn:hover {\n  opacity: 0.92;\n  transform: translateY(-1px);\n  box-shadow: 0 8px 18px rgba(61, 166, 207, 0.22);\n}\n\n#submit-btn:active {\n  transform: translateY(0);\n}\n\n/* ===================================================== */\n/* RESULT / COMPLETION TEXT */\n/* ===================================================== */\n\npre,\ncode {\n  white-space: pre-wrap;\n  word-break: break-word;\n}\n\n.markdown,\n.markdown-body {\n  line-height: 1.7;\n  color: #0f172a !important;\n}\n\n/* ===================================================== */\n/* RESPONSIVE */\n/* ===================================================== */\n\n@media (max-width: 640px) {\n  .container {\n    padding: 24px 12px;\n  }\n\n  .card {\n    padding: 28px 20px;\n  }\n\n  .form-header h1 {\n    font-size: 23px;\n  }\n\n  .form-group.html {\n    padding: 22px 18px;\n    font-size: 13.5px;\n  }\n\n  textarea {\n    min-height: 220px;\n  }\n}"
+        }
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.5,
+      "position": [0, 0],
+      "id": "57161b53-ad7e-439c-b1a0-ea5f5e5d3a44",
+      "name": "Article Input Form",
+      "webhookId": "64473584-d916-4f24-bcf9-2a600e9a9cc4"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/predict-explain",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  input_type: \"text\",\n  title: $json.Title || \"\",\n  content: $json.Content || \"\"\n}) }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [208, 0],
+      "id": "0606ccd4-87d0-4f1f-a0df-e2f9c17af581",
+      "name": "Call Local NLP API"
+    },
+    {
+      "parameters": {
+        "jsCode": "const apiStatus = $json.status || \"unknown\";\n\nif (apiStatus !== \"success\" || !$json.prediction || !$json.explanation) {\n  return [\n    {\n      json: {\n        status: \"error\",\n        result_title: \"Classification Failed\",\n        result_summary: \"The system could not generate a classification result.\",\n        message: $json.message || \"Unknown error from local NLP API.\",\n        raw_response: $json\n      }\n    }\n  ];\n}\n\n// ================================\n// Label display mapping\n// ================================\n\nconst LABEL_DISPLAY_MAP = {\n  agriculture_fisheries: \"Agriculture & Fisheries\",\n  banking_finance: \"Banking & Finance\",\n  consumer_retail_fnb: \"Consumer, Retail & F&B\",\n  energy_mining: \"Energy & Mining\",\n  healthcare_pharma: \"Healthcare & Pharma\",\n  property_construction: \"Property & Construction\",\n  technology_telecom: \"Technology & Telecom\",\n  transport_automotive: \"Transport & Automotive\"\n};\n\nfunction toDisplayLabel(label) {\n  if (!label) return \"Unknown Industry\";\n\n  const raw = String(label).trim();\n\n  if (LABEL_DISPLAY_MAP[raw]) {\n    return LABEL_DISPLAY_MAP[raw];\n  }\n\n  return raw\n    .replace(/_/g, \" \")\n    .replace(/\\b\\w/g, char => char.toUpperCase());\n}\n\nfunction normalizeExplanationText(text) {\n  if (!text) return \"\";\n\n  let normalized = String(text);\n\n  for (const [rawLabel, displayLabel] of Object.entries(LABEL_DISPLAY_MAP)) {\n    const escapedRaw = rawLabel.replace(/[.*+?^${}()|[\\]\\\\]/g, \"\\\\$&\");\n    normalized = normalized.replace(new RegExp(escapedRaw, \"g\"), displayLabel);\n  }\n\n  return normalized;\n}\n\n// ================================\n// Main formatting\n// ================================\n\nconst prediction = $json.prediction;\nconst explanation = $json.explanation;\n\nconst topLabelRaw = prediction.top_label;\nconst topLabelDisplay = toDisplayLabel(topLabelRaw);\n\nconst top3Formatted = prediction.top_3.map(item => {\n  return {\n    rank: item.rank,\n    raw_industry: item.label,\n    industry: toDisplayLabel(item.label),\n    confidence_percent: `${Math.round(item.confidence * 100)}%`\n  };\n});\n\nconst normalizedExplanation = normalizeExplanationText(explanation.reason);\n\nconst evidenceText = explanation.matched_keywords && explanation.matched_keywords.length > 0\n  ? explanation.matched_keywords.join(\", \")\n  : \"No specific keyword evidence detected.\";\n\nconst supportingText = explanation.supporting_sentences && explanation.supporting_sentences.length > 0\n  ? explanation.supporting_sentences[0]\n  : \"No supporting sentence available.\";\n\nconst resultText = `\nIndustry Relevance Classification Result\n\nTop Industry:\n${topLabelDisplay}\n\nConfidence:\n${Math.round(prediction.top_confidence * 100)}%\n\nTop 3 Closest Industries:\n1. ${top3Formatted[0].industry} - ${top3Formatted[0].confidence_percent}\n2. ${top3Formatted[1].industry} - ${top3Formatted[1].confidence_percent}\n3. ${top3Formatted[2].industry} - ${top3Formatted[2].confidence_percent}\n\nExplanation:\n${normalizedExplanation}\n\nEvidence:\n${evidenceText}\n\nSupporting Sentence:\n${supportingText}\n`.trim();\n\nreturn [\n  {\n    json: {\n      status: \"success\",\n      result_title: \"Industry Relevance Classification Result\",\n\n      raw_top_label: topLabelRaw,\n      top_label: topLabelDisplay,\n\n      confidence_percent: `${Math.round(prediction.top_confidence * 100)}%`,\n      closest_industries: top3Formatted,\n\n      explanation: normalizedExplanation,\n      evidence: explanation.matched_keywords,\n      supporting_sentences: explanation.supporting_sentences,\n      result_text: resultText\n    }\n  }\n];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [416, 0],
+      "id": "0d1cf7be-35b6-4ba6-aa58-2f53e651a52f",
+      "name": "Format Classification Result"
+    },
+    {
+      "parameters": {
+        "operation": "completion",
+        "completionTitle": "✅ Classification Completed",
+        "completionMessage": "=<div class=\"completion-enterprise\">\n\n  <div class=\"result-status\">\n    ✔ Article Successfully Classified\n  </div>\n\n  <p class=\"intro-text\">\n    The article has been analyzed by the <strong>Industry Relevance Scoring System</strong>.\n    The result below shows the predicted industry, confidence score, closest industries,\n    explanation, and supporting evidence.\n  </p>\n\n  <div class=\"main-result-card\">\n    <div class=\"section-kicker\">Top Predicted Industry</div>\n    <div class=\"main-label\">{{ $json.top_label }}</div>\n    <div class=\"confidence-badge\">Confidence: {{ $json.confidence_percent }}</div>\n  </div>\n\n  <div class=\"result-section\">\n    <div class=\"section-title\">Top 3 Closest Industries</div>\n\n    <div class=\"top3-grid\">\n\n      <div class=\"rank-card rank-card-primary\">\n        <div class=\"rank-number\">1</div>\n        <div class=\"rank-label\">{{ $json.closest_industries[0].industry }}</div>\n        <div class=\"rank-score\">{{ $json.closest_industries[0].confidence_percent }}</div>\n      </div>\n\n      <div class=\"rank-card\">\n        <div class=\"rank-number\">2</div>\n        <div class=\"rank-label\">{{ $json.closest_industries[1].industry }}</div>\n        <div class=\"rank-score\">{{ $json.closest_industries[1].confidence_percent }}</div>\n      </div>\n\n      <div class=\"rank-card\">\n        <div class=\"rank-number\">3</div>\n        <div class=\"rank-label\">{{ $json.closest_industries[2].industry }}</div>\n        <div class=\"rank-score\">{{ $json.closest_industries[2].confidence_percent }}</div>\n      </div>\n\n    </div>\n  </div>\n\n  <div class=\"info-card explanation-card\">\n    <div class=\"section-title\">Generated Explanation</div>\n    <p>{{ $json.explanation }}</p>\n  </div>\n\n  <div class=\"info-card evidence-card\">\n    <div class=\"section-title\">Evidence Keywords</div>\n    <p>{{ ($json.evidence || []).join(\", \") }}</p>\n  </div>\n\n  <div class=\"info-card\">\n    <div class=\"section-title\">Supporting Sentence</div>\n    <p><em>{{ ($json.supporting_sentences || [])[0] }}</em></p>\n  </div>\n\n<div class=\"deployment-footer\">\n  <p class=\"project-name\">\n    Industry Relevance Scoring System\n  </p>\n</div>\n\n</div>",
+        "options": {
+          "customCss": "=/* ============================= */\n/* GLOBAL PAGE */\n/* ============================= */\n\nbody {\n  margin: 0 !important;\n  background: #f4f7fb !important;\n  font-family: Inter, \"Segoe UI\", Arial, sans-serif !important;\n  color: #0f172a !important;\n}\n\n.container {\n  width: 100% !important;\n  max-width: none !important;\n  padding: 40px 16px !important;\n  box-sizing: border-box !important;\n}\n\n.container > section {\n  width: 100% !important;\n  max-width: 1080px !important;\n  margin: 0 auto !important;\n}\n\n.card {\n  width: 100% !important;\n  padding: 40px 38px !important;\n  background: #ffffff !important;\n  border: 1px solid #e2e8f0 !important;\n  border-radius: 18px !important;\n  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07) !important;\n}\n\n/* ============================= */\n/* HEADER */\n/* ============================= */\n\n.header {\n  text-align: left !important;\n}\n\n.header h1 {\n  text-align: center !important;\n  font-size: 32px !important;\n  font-weight: 800 !important;\n  color: #0f172a !important;\n  margin: 0 0 34px !important;\n  letter-spacing: -0.02em !important;\n}\n\n.header h1::after {\n  content: \"\";\n  display: block;\n  width: 72px;\n  height: 4px;\n  background: #3da6cf;\n  margin: 18px auto 0;\n  border-radius: 999px;\n}\n\n/* hide empty n8n paragraph wrapper */\n.header > p:first-of-type {\n  display: none !important;\n}\n\n/* root completion wrapper: n8n strips classes, so target direct div */\n.header > div {\n  max-width: 920px !important;\n  margin: 0 auto !important;\n  font-size: 15px !important;\n  line-height: 1.65 !important;\n  color: #0f172a !important;\n}\n\n/* reset text */\n.header > div p,\n.header > div div {\n  color: #0f172a !important;\n  font-size: 15px !important;\n}\n\n/* ============================= */\n/* SUCCESS BADGE */\n/* root > div #1 */\n/* ============================= */\n\n.header > div > div:nth-of-type(1) {\n  display: block !important;\n  width: fit-content !important;\n  margin: 0 auto 20px !important;\n  padding: 9px 18px !important;\n  border-radius: 999px !important;\n  background: #ecfdf5 !important;\n  color: #047857 !important;\n  font-weight: 800 !important;\n  font-size: 15px !important;\n}\n\n/* intro paragraph */\n.header > div > p:nth-of-type(1) {\n  max-width: 780px !important;\n  margin: 0 auto 30px !important;\n  text-align: center !important;\n  color: #475569 !important;\n  font-size: 15px !important;\n  line-height: 1.7 !important;\n}\n\n/* ============================= */\n/* MAIN RESULT CARD */\n/* root > div #2 */\n/* ============================= */\n\n.header > div > div:nth-of-type(2) {\n  margin: 0 0 30px !important;\n  padding: 32px 26px !important;\n  border-radius: 18px !important;\n  background: #eef8fc !important;\n  border: 1px solid #bde7f4 !important;\n  text-align: center !important;\n}\n\n/* Top Predicted Industry */\n.header > div > div:nth-of-type(2) > div:nth-child(1) {\n  color: #475569 !important;\n  font-size: 13px !important;\n  font-weight: 850 !important;\n  text-transform: uppercase !important;\n  letter-spacing: 0.06em !important;\n  margin-bottom: 10px !important;\n}\n\n/* label */\n.header > div > div:nth-of-type(2) > div:nth-child(2) {\n  color: #0f172a !important;\n  font-size: 40px !important;\n  font-weight: 850 !important;\n  letter-spacing: -0.03em !important;\n  margin-bottom: 16px !important;\n}\n\n/* confidence badge */\n.header > div > div:nth-of-type(2) > div:nth-child(3) {\n  display: inline-block !important;\n  padding: 8px 18px !important;\n  border-radius: 999px !important;\n  background: #3da6cf !important;\n  color: #ffffff !important;\n  font-weight: 850 !important;\n}\n\n/* ============================= */\n/* TOP 3 SECTION */\n/* root > div #3 */\n/* ============================= */\n\n.header > div > div:nth-of-type(3) {\n  margin-bottom: 28px !important;\n}\n\n/* section title */\n.header > div > div:nth-of-type(3) > div:nth-child(1) {\n  color: #475569 !important;\n  font-size: 13px !important;\n  font-weight: 850 !important;\n  text-transform: uppercase !important;\n  letter-spacing: 0.06em !important;\n  margin-bottom: 12px !important;\n}\n\n/* top 3 grid */\n.header > div > div:nth-of-type(3) > div:nth-child(2) {\n  display: grid !important;\n  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;\n  gap: 14px !important;\n}\n\n/* rank cards */\n.header > div > div:nth-of-type(3) > div:nth-child(2) > div {\n  padding: 20px 16px !important;\n  border-radius: 16px !important;\n  background: #ffffff !important;\n  border: 1px solid #e2e8f0 !important;\n  text-align: center !important;\n  box-shadow: 0 5px 14px rgba(15, 23, 42, 0.05) !important;\n}\n\n.header > div > div:nth-of-type(3) > div:nth-child(2) > div:nth-child(1) {\n  background: #f0faff !important;\n  border-color: #bde7f4 !important;\n}\n\n/* rank number */\n.header > div > div:nth-of-type(3) > div:nth-child(2) > div > div:nth-child(1) {\n  display: inline-flex !important;\n  align-items: center !important;\n  justify-content: center !important;\n  width: 32px !important;\n  height: 32px !important;\n  margin-bottom: 12px !important;\n  border-radius: 999px !important;\n  background: #3da6cf !important;\n  color: #ffffff !important;\n  font-weight: 850 !important;\n}\n\n.header > div > div:nth-of-type(3) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1),\n.header > div > div:nth-of-type(3) > div:nth-child(2) > div:nth-child(3) > div:nth-child(1) {\n  background: #94a3b8 !important;\n}\n\n/* rank label */\n.header > div > div:nth-of-type(3) > div:nth-child(2) > div > div:nth-child(2) {\n  margin-bottom: 6px !important;\n  color: #0f172a !important;\n  font-size: 15px !important;\n  font-weight: 850 !important;\n  word-break: break-word !important;\n}\n\n/* rank score */\n.header > div > div:nth-of-type(3) > div:nth-child(2) > div > div:nth-child(3) {\n  color: #3da6cf !important;\n  font-size: 18px !important;\n  font-weight: 850 !important;\n}\n\n/* ============================= */\n/* INFO CARDS */\n/* root > div #4 #5 #6 */\n/* ============================= */\n\n.header > div > div:nth-of-type(4),\n.header > div > div:nth-of-type(5),\n.header > div > div:nth-of-type(6) {\n  margin-bottom: 20px !important;\n  padding: 20px 22px !important;\n  border-radius: 16px !important;\n  background: #ffffff !important;\n  border: 1px solid #e2e8f0 !important;\n  box-shadow: 0 5px 14px rgba(15, 23, 42, 0.04) !important;\n}\n\n.header > div > div:nth-of-type(4) {\n  border-left: 5px solid #3da6cf !important;\n}\n\n.header > div > div:nth-of-type(5) {\n  background: #eef8fc !important;\n  border-color: #bde7f4 !important;\n}\n\n/* info title */\n.header > div > div:nth-of-type(4) > div,\n.header > div > div:nth-of-type(5) > div,\n.header > div > div:nth-of-type(6) > div {\n  color: #475569 !important;\n  font-size: 13px !important;\n  font-weight: 850 !important;\n  text-transform: uppercase !important;\n  letter-spacing: 0.06em !important;\n  margin-bottom: 10px !important;\n}\n\n/* info paragraph */\n.header > div > div:nth-of-type(4) > p,\n.header > div > div:nth-of-type(5) > p,\n.header > div > div:nth-of-type(6) > p {\n  margin: 0 !important;\n  color: #0f172a !important;\n  line-height: 1.7 !important;\n  text-align: justify !important;\n  font-size: 15px !important;\n}\n\n.header > div > div:nth-of-type(5) > p {\n  color: #0f6f91 !important;\n  font-weight: 850 !important;\n}\n\n/* ============================= */\n/* FOOTER */\n/* root > div #7 */\n/* ============================= */\n\n.header > div > div:nth-of-type(7) {\n  margin-top: 30px !important;\n  padding-top: 20px !important;\n  border-top: 1px solid #e2e8f0 !important;\n  text-align: center !important;\n}\n\n.header > div > div:nth-of-type(7) p {\n  margin: 0 0 8px !important;\n  color: #475569 !important;\n  text-align: center !important;\n  font-size: 14px !important;\n}\n\n.header > div > div:nth-of-type(7) p:last-child {\n  color: #0f172a !important;\n  font-weight: 850 !important;\n}\n\n/* ============================= */\n/* RESPONSIVE */\n/* ============================= */\n\n@media (max-width: 760px) {\n  .card {\n    padding: 26px 18px !important;\n  }\n\n  .header h1 {\n    font-size: 24px !important;\n  }\n\n  .header > div > div:nth-of-type(2) > div:nth-child(2) {\n    font-size: 30px !important;\n  }\n\n  .header > div > div:nth-of-type(3) > div:nth-child(2) {\n    grid-template-columns: 1fr !important;\n  }\n}"
+        }
+      },
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 2.5,
+      "position": [640, 0],
+      "id": "ca41673a-9fe9-4ea3-876a-8054b4b04718",
+      "name": "Display Result",
+      "webhookId": "3773a0dc-a92f-49cb-a665-50fbaa41e49d"
+    }
+  ],
+  "connections": {
+    "Article Input Form": {
+      "main": [
+        [
+          {
+            "node": "Call Local NLP API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Call Local NLP API": {
+      "main": [
+        [
+          {
+            "node": "Format Classification Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Classification Result": {
+      "main": [
+        [
+          {
+            "node": "Display Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "63069c0bcb6da76c974cbb6776de854a1f5dc0c9eb22ac2d8e7be5be7c12d087"
+  }
+}
